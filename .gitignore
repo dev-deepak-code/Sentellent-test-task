@@ -1,0 +1,31 @@
+# Environment files and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+logs
+
+# Python files
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+backend/logs/
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
